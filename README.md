@@ -30,5 +30,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0185-department-top-three-salaries](https://github.com/Kin-N/SQL-leetcode-solution/tree/main/0185-department-top-three-salaries/) | Hard |
 | [0197-rising-temperature](https://github.com/Kin-N/SQL-leetcode-solution/tree/main/0197-rising-temperature/) | Easy |
 | [0262-trips-and-users](https://github.com/Kin-N/SQL-leetcode-solution/tree/main/0262-trips-and-users/) | Hard |
+| [0511-game-play-analysis-i](https://github.com/Kin-N/SQL-leetcode-solution/tree/main/0511-game-play-analysis-i/) | Easy |
 | [0570-managers-with-at-least-5-direct-reports](https://github.com/Kin-N/SQL-leetcode-solution/tree/main/0570-managers-with-at-least-5-direct-reports/) | Medium |
 <!---LeetCode Topics End-->
