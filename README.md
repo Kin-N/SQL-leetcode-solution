@@ -27,5 +27,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0182-duplicate-emails](https://github.com/Kin-N/SQL-leetcode-solution/tree/main/0182-duplicate-emails/) | Easy |
 | [0183-customers-who-never-order](https://github.com/Kin-N/SQL-leetcode-solution/tree/main/0183-customers-who-never-order/) | Easy |
 | [0184-department-highest-salary](https://github.com/Kin-N/SQL-leetcode-solution/tree/main/0184-department-highest-salary/) | Medium |
+| [0185-department-top-three-salaries](https://github.com/Kin-N/SQL-leetcode-solution/tree/main/0185-department-top-three-salaries/) | Hard |
 | [0570-managers-with-at-least-5-direct-reports](https://github.com/Kin-N/SQL-leetcode-solution/tree/main/0570-managers-with-at-least-5-direct-reports/) | Medium |
 <!---LeetCode Topics End-->
