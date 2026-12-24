@@ -4,15 +4,19 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 <!---LeetCode Topics Start-->
 # LeetCode Topics
 ## Linked List
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0002-add-two-numbers](https://github.com/Kin-N/SQL-leetcode-solution/tree/master/0002-add-two-numbers) |
 ## Math
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0002-add-two-numbers](https://github.com/Kin-N/SQL-leetcode-solution/tree/master/0002-add-two-numbers) |
 ## Recursion
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0002-add-two-numbers](https://github.com/Kin-N/SQL-leetcode-solution/tree/master/0002-add-two-numbers) |
+## Database
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0570-managers-with-at-least-5-direct-reports](https://github.com/Kin-N/SQL-leetcode-solution/tree/main/0570-managers-with-at-least-5-direct-reports/) | Medium |
 <!---LeetCode Topics End-->
