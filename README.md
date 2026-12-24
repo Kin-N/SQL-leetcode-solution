@@ -18,5 +18,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Database
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0175-combine-two-tables](https://github.com/Kin-N/SQL-leetcode-solution/tree/main/0175-combine-two-tables/) | Easy |
 | [0570-managers-with-at-least-5-direct-reports](https://github.com/Kin-N/SQL-leetcode-solution/tree/main/0570-managers-with-at-least-5-direct-reports/) | Medium |
 <!---LeetCode Topics End-->
