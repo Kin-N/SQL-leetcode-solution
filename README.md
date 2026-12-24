@@ -21,5 +21,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0175-combine-two-tables](https://github.com/Kin-N/SQL-leetcode-solution/tree/main/0175-combine-two-tables/) | Easy |
 | [0176-second-highest-salary](https://github.com/Kin-N/SQL-leetcode-solution/tree/main/0176-second-highest-salary/) | Medium |
 | [0177-nth-highest-salary](https://github.com/Kin-N/SQL-leetcode-solution/tree/main/0177-nth-highest-salary/) | Medium |
+| [0178-rank-scores](https://github.com/Kin-N/SQL-leetcode-solution/tree/main/0178-rank-scores/) | Medium |
 | [0570-managers-with-at-least-5-direct-reports](https://github.com/Kin-N/SQL-leetcode-solution/tree/main/0570-managers-with-at-least-5-direct-reports/) | Medium |
 <!---LeetCode Topics End-->
