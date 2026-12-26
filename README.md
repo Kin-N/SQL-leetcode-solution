@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0550-game-play-analysis-iv](https://github.com/Kin-N/SQL-leetcode-solution/tree/main/0550-game-play-analysis-iv/) | Medium |
 | [0570-managers-with-at-least-5-direct-reports](https://github.com/Kin-N/SQL-leetcode-solution/tree/main/0570-managers-with-at-least-5-direct-reports/) | Medium |
 | [0577-employee-bonus](https://github.com/Kin-N/SQL-leetcode-solution/tree/main/0577-employee-bonus/) | Easy |
+| [0584-find-customer-referee](https://github.com/Kin-N/SQL-leetcode-solution/tree/main/0584-find-customer-referee/) | Easy |
 | [0585-investments-in-2016](https://github.com/Kin-N/SQL-leetcode-solution/tree/main/0585-investments-in-2016/) | Medium |
 | [0601-human-traffic-of-stadium](https://github.com/Kin-N/SQL-leetcode-solution/tree/main/0601-human-traffic-of-stadium/) | Hard |
 <!---LeetCode Topics End-->
